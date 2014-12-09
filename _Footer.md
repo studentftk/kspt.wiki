@@ -2,8 +2,9 @@
 * https://vk.com/dev/oauth_dialog
 
 ### Формат ошибок:
-exception: <String>
-message: <String>
+exception: [String]
+message: [String]
+
 Пример: {"message":"SQL: There are no user with token: c016e0f003498df75a3c1eb9eeef1c9343c6db382602e8b8f1fe3251157ba37c3c2032e2348f63a","exception":"java.util.NoSuchElementException"}
 
 ### Получение cообщений:
