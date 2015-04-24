@@ -2,14 +2,14 @@
 **ALSO** you can everywhere receive different exceptions - ParseLong, IllegalArgument, ParseInt and others
 
 ### 1) /messages.get
-> `https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>`
+ `https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>`
 
 **returns**: OK and answer <array of JSON(Message)>
 
 //Comment: [] - optional parameters
 
 ### 2) /user.get
-> `https://studentftk.tk/user.get?id=<long>&socialToken=<string>`
+ `https://studentftk.tk/user.get?id=<long>&socialToken=<string>`
 
 **returns**: OK and answer <User> (unique)
 
