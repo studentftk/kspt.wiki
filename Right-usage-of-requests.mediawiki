@@ -42,4 +42,4 @@ https://studentftk.tk/comments.get?[id=<long>|type=[places|news]&entityId=<integ
 //Comment: You have three ways to get comments: with comment ID, with entityId and type of entity (news or places) or the third way - specify just socialToken. TODO: specify id of user which comments you want to see
 12) /comments
 https://studentftk.tk/comments?op=[add|del]&type=[places|news]&entityId=<long>&head=<string>&text=<string>&socialToken=<string>[&previousComment=<long>]
-*returns: OK and "" (_clean page_)
+*returns: OK and "" (clean page)
