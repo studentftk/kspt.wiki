@@ -1,4 +1,4 @@
-0) If anywhere you will not use parameter _socialToken_, you will receive _SecurityException _and ERROR code at result. As well as if this is not the latest social token for the user, you'll also receive this exception and ERROR code.
+0) If anywhere you will not use parameter socialToken, you will receive SecurityException and ERROR code at result. As well as if this is not the latest social token for the user, you'll also receive this exception and ERROR code.
 *ALSO you can everywhere receive different exceptions - ParseLong, IllegalArgument, ParseInt and others
 1) /messages.get
 https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>
@@ -9,17 +9,17 @@ https://studentftk.tk/user.get?id=<long>&socialToken=<string>
 **returns**: OK and answer <User> (unique)
 # 3) /messages.send
 https://studentftk.tk/messages.send?destination=<long>&message=<string>&socialToken=<string>
-*returns: OK and "" (_clean page_)
+*returns: OK and "" (clean page)
 4) /oauth
 https://studentftk.tk/oauth?code=<string>
-*returns: OK and "" (_clean page_)
+*returns: OK and "" (clean page)
 5) /checkins.get
 https://studentftk.tk/checkins.get?id=<long>&[&count=<integer>]&socialToken=<string>
 *returns: OK and <array of JSON(Checkin)>
 //Comment: default count is 10
 6)/checkin
 https://studentftk.tk/checkin?idPlace=<long>&socialToken=<string>
-**returns**: OK and "" (_clean page_)
+**returns**: OK and "" (clean page)
 7) /places.get
 https://studentftk.tk/places.get?[id=<long>|type=<string>]&socialToken=<string>
 *returns: OK and <array of JSON(Place)>
@@ -34,7 +34,7 @@ https://studentftk.tk/friends.get?socialToken=<string>
 //Comment: maybe later we should add getting friends by id, not just own friends
 # 10) /friends
 https://studentftk.tk/friends?idVkFriend=<long>&op=[del|add|<nothing>]&socialToken=<string>
-*returns: OK and "" (_clean page_)
+*returns: OK and "" (clean page)
 //Comment: you could not to specify the _op_ parameter, then default operation is adding the friend (or for this reason you could specify op=add)
 11) /comments.get
 https://studentftk.tk/comments.get?[id=<long>|type=[places|news]&entityId=<integer>|<nothing>]&socialToken=<string>
