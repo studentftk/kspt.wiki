@@ -1,4 +1,5 @@
-0) If anywhere you will not use parameter __socialToken__, you will receive __SecurityException__ and ERROR code at result. As well as if this is not the latest social token for the user, you'll also receive this exception and ERROR code.
+### Important!
+If anywhere you will __not__ use parameter __socialToken__, you will receive __SecurityException__ and ERROR code at result. As well as if this is not the latest social token for the user, you'll also receive this exception and ERROR code.
 **ALSO** you can everywhere receive different exceptions - ParseLong, IllegalArgument, ParseInt and others
 
 ### 1) /messages.get
