@@ -2,7 +2,7 @@
 **ALSO** you can everywhere receive different exceptions - ParseLong, IllegalArgument, ParseInt and others
 
 # 1) /messages.get
-> https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>
+> `https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>`
 **returns**: OK and answer <array of JSON(Message)>
 //Comment: [] - optional parameters
 
