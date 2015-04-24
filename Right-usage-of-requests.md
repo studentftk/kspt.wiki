@@ -1,7 +1,9 @@
 0) If anywhere you will not use parameter socialToken, you will receive SecurityException and ERROR code at result. As well as if this is not the latest social token for the user, you'll also receive this exception and ERROR code.
 *ALSO you can everywhere receive different exceptions - ParseLong, IllegalArgument, ParseInt and others
 1) /messages.get
+<code>
 https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>
+</code>
 *returns: OK and answer <array of JSON(Message)>
 //Comment: [] - optional parameters
 2) /user.get
