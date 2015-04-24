@@ -4,7 +4,7 @@
 ### 1) /messages.get
 > `https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>`
 
-`**returns**: OK and answer <array of JSON(Message)>`
+**returns**: `OK and answer <array of JSON(Message)>`
 
 Comment: [] - optional parameters
 
