@@ -3,7 +3,8 @@
 
 ### 1) /messages.get
 > `https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>`
-**returns**: OK and answer <array of JSON(Message)>
+
+`**returns**: OK and answer <array of JSON(Message)>`
 
 Comment: [] - optional parameters
 
@@ -25,7 +26,7 @@ Comment: [] - optional parameters
 ### 5) /checkins.get
 > `https://studentftk.tk/checkins.get?id=<long>&[&count=<integer>]&socialToken=<string>`
 
-**returns**: OK and <array of JSON(Checkin)>
+`**returns**: OK and <array of JSON(Checkin)>`
 
 Comment: default count is 10
 
