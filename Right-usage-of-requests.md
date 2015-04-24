@@ -3,15 +3,19 @@
 
 # 1) /messages.get
 > `https://studentftk.tk/messages.get?[from=<timestamp>]&type=[send|receive]&socialToken=<string>`
+
 **returns**: OK and answer <array of JSON(Message)>
+
 //Comment: [] - optional parameters
 
 # 2) /user.get
-> https://studentftk.tk/user.get?id=<long>&socialToken=<string>
+> `https://studentftk.tk/user.get?id=<long>&socialToken=<string>`
+
 **returns**: OK and answer <User> (unique)
 
 # 3) /messages.send
-> https://studentftk.tk/messages.send?destination=<long>&message=<string>&socialToken=<string>
+> `https://studentftk.tk/messages.send?destination=<long>&message=<string>&socialToken=<string>`
+
 **returns**: OK and "" (clean page)
 
 # 4) /oauth
